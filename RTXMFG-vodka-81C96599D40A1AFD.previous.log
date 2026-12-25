@@ -1,0 +1,225 @@
+﻿[14:23:19.283] MFG_PROXY_UI executable links D3D12 or Vulkan creation and no D3D11 creation: no DirectX 11 menu or D3D11 gateway (step=application_api)
+[14:23:19.283] MFG_PROXY_UI armed mainGraphicsImports=2 graphicsProbes=0 nativeTableWrites=0
+[14:23:19.286] Session diagnostics (beta): every line carries local time; first-chance faults (8 distinct sites written as they happen) and unhandled exceptions are recorded with a stack; minidump E:\vodka-win64\RTXMFG-vodka-81C96599D40A1AFD.crash.dmp (the first GPU driver fault at first chance: .fault.dmp beside it); "Session end" closes a normal exit. A log that stops without it was ended abruptly (fail-fast, TerminateProcess or Task Manager, a hang, or power loss).
+[14:23:19.287] Session: process 17884 started 2026-12-22 14:23:18.531 local (UTC+03:00); log opened 0.8 s later
+[14:23:19.287] System: Windows 11 (10.0.26300.10251, 26H2), CPU 13th Gen Intel(R) Core(TM) i7-13650HX with 20 logical processors, RAM 15.8 GB (10.1 GB free)
+[14:23:19.288] Display adapter: NVIDIA GeForce RTX 4060 Laptop GPU, driver 32.0.16.2147 (NVIDIA 621.47) dated 11-28-2026 by NVIDIA
+[14:23:19.288] Display adapter: Parsec Virtual Display Adapter, driver 0.45.0.0 dated 1-25-2024 by Parsec Cloud, Inc.
+[14:23:19.288] Display adapter: Meta Virtual Monitor, driver 15.52.32.370 dated 4-23-2026 by Meta Inc.
+[14:23:19.288] Executable: E:\vodka-win64\vodka.exe, file no version resource
+[14:23:19.289] Backend module: E:\vodka-win64\mfg\MFGUnlocker.dll, file 1.7.3.5, product "MFG Unlocker" 1.7.3
+[14:23:19.289] NGX_RESULT_LITE enabled=1 runtimeCreateLimit=16 providerEntryLimit=16 providerResults=entry-only newHooks=0 DRED=0
+[14:23:19.423] Initial control: mode=follow multiplier=2x dynamicTarget=0 FPS dynamicExperimental56=0 generatedOnlyDebug=0 intervalLogging=0; config: E:\vodka-win64\RTXMFG-Universal.json
+[14:23:19.423] Patch worker started for PID 17884
+[14:23:19.424] RTX 30 DLSS-G declaration: armed=0 gpuArchitecture=0x0 implementation=0x0 nvapiRedirected=0x0
+[14:23:19.424] Diagnostics reused per executable: log=E:\vodka-win64\RTXMFG-vodka-81C96599D40A1AFD.log status=E:\vodka-win64\RTXMFG-Universal.status.json processBirth=134424121985312673 executable=E:\vodka-win64\vodka.exe
+[14:23:19.424] Diagnostic files: runtime log on ([Diagnostics] Logging=0 in RTX40MFG-UI.ini: off), status file every 30 s and on changes (RTXMFG_DIAGNOSTIC_STATUS_HEARTBEAT=1: every second), interval trace off (RTXMFG_DIAGNOSTIC_INTERVAL_TRACE=1)
+[14:23:19.424] RTXMFG build=1.7.3 source=v1.5-flipmeter-20261006 base=intel6.6+optiscaler.1+ring2.3+dltb.2+slhost.1+flipmeter.18+hairdiscovery.1.4.2+reflexfg.2+capture.2+optixell.1+optiout.1+optipace.1+model2x.1+mvfill.1+uioff.1+uistable.1+mfgport.1+hudmatch.1+optiport.1+optcapture.1+optiportdefault.1+xefgdiscovery.1+slrestart.1+nvapipin.1+modeltoggle.1+uirefresh.1+noport.1+optiredirect.1+reflexport.1+portback.1+optionly.1+delayload.1+rtx30.3+xellungated.1+specialk.1a+themidaimports.1+modelchoice.1+xefgmodel.1+splat.2+scenechange.1+xellinput.1+rtx30sl2732.1+mfgunlocker.1+presetc.3+rtx30presetc.1+rtx30stable.1+rtx30ota.1+cudawrapped.2+l10n.8+pin.4+turing.1+sm120.1+unet.1+nvlist.1+rtx30nvapi.1+rtx30buffers.1+gpuname.1+arcnative.3+rtx30flip.2+cudaowner.1+dredtable.1+optidlssg.1+xefgflipmeter.2+releaseleak.1+flipkey.1+cap6.1+optirtx30.1+livepreset.2+routegen.1+hitch.1+xefg134.1+rtx30vulkan.1+vkholes.1+vkvsync.1+vkfps.1+srpreset.1+srpreset.2+srpreset.3+srpreset.4+seam.1+scene.1+logpath.1+rtx20dlssg.1+slinitloop.1+lean160.1+xefgrace.1+latency.1+livepresetall.1+rtx50.1+slinitfg.1+slinitfg.2+psorefused.1+ring2.4+flipqueue.2+vsync.1+coupled.1+wine.1+follow.1+prodtarget.1+menucap.1+vkpreset.1+vsync.2+gatepass.1+vkxefg.1+vkxefg.2+vkxefg.3+vkxefg.4+vkxefg.5+hostgate.1+menu16.1+amdkeep.1+rtx30presetstatus.1+vkswapext.1+presentqueue.1+lockin.1+logkeep.1+amdflip.1+amdqueue.1+presenterlead.1+cudafault.1+mailbox.1+stallguard.1+reflexgate.1+slinitfg.3+dlaalabel.1+crashhost.1+ngxforward.1+vkreflex.1+amdcount.1+hdrpq.1+amdlog.1+amdqueue.2+amdqueue.3+heldrate.1+dlss5.1+dlss5queue.1+dlss5tab.1+dlss5inputs.1+dlss5present.1+dlss5layout.1+dlss5auto.1+dlss5autolabel.1+dlss5rgbamv.1+dlss5unwrap.2+dlss5optiui.1+dlss5optichain.2+dlss5optikey.1+dlss5compare.5+dlss5unwrap.3+dlss5inputs.2+vkdlss5.1+xefgmenu.1+dlss5boost.1+dlss5boost.2+dlss5boost.3+dlss5boost.4+dlss5dots.1+diag171.1+ringcap.1+xemfgsa.1+xemfgsa.2+xemfgsa.3+xemfgsa.4+xemfgsa.5+xemfgsa.6+dlss5adv.1+hairshade.1+hairtrans.3+hairbounce.1+hairalbedo.1+hairtrans.4+hairrefl.1+hairdebug.1+hairstencil.1+hairfold.1+dlss5halfrate.1+dlss5gate.1+vkstages.1+xemfghint.1+underlinetabs.1+halfrateoff.1+firstready.1+interopmenu.3+halfgrid.1+menupoll.1+autoscale.1+autoscale.2+outputwait.1+menufallback.1+dlss5owner.1+runtimesearch.1+startwatch.1+seamstats.1+dlss5cost.1+dx11note.1+faultalive.1+exposureoff.1+amd6x.1+bimodal.1+hdrbridge.1+optiuirevert.1+deepheld.1+smallchain.1+factoryhook.1+smallchain.2+flipkeyoff.1+optimenu.1+admitoffmin.1+dlss5noratio.1+menutab.2+menumouse.1+sapacing.2+admitoff.1+oldruntime.1+nvpresent.1+keybinds.2+debloat.1+debloat.2+slim.1+keybinds.3+winemenu.1+menunotes.1+menuout.1+dlssgtab.1+dlssgtab.2+nrouter.1+optinr.1+menuout.2+nrnames.1+dx11nr.1+nrscale.1+latency.2+pacelock.1+idanchor.1+tabdefault.1+clstate.1+latmon.1+xemfglive.1+latmon.2+latmon.3+xemfglive.2+latmon.4+xemfglive.3+xemfglive.4+xemfglive.6+autorect.1+autofps.1+xemfglive.7+xemfglive.8+xemfglive.9+keyrelease.1+pluginabi.1+diskwrites.1+diskwrites.2+diskwrites.3+pacerfix.3+vmemlog.1+privboot.1+heldprobe.1+wrapbuffers.1+metergate.1+hosthandle.1+rejectlog.1+winequeue.1+rejectlog.2+sleepsight.1+optisleep.1+sdkscan.1+optispace.1+dispoll.1+rtxhair.1+rtxhair.2+rtxhair.3+rtxhair.4+rtxhair.5+rtxhair.6+vkprov.1+vkprov.2+vkprov.3+vkprov.4+hairauto.1+nulltoken.1+discordfix.1+hudlatch.1+portstatus.1+pacediag.1+dlss5presets.1+dlss5presets.2+dlss5tab.1+ngxprov.1+fg95prov.1+vkhair.1+apisetgpa.1+beta2fix.1+ngxrect.1+rtx30ngx.1+ghfix.1+vkhairchain.1+ngxcuda.1+ngxcuda.2+hairmem.2+sl212direct.1+beta3fix.1+pluginprov.2+gatehold.1+xmxdefault.1+hostport.1+slim.2+sl1pass.1+dlss5mips.1+dlss5finite.1+cowtwin.1+cudaheld.1+provkey.1+slprov.1+genswap.1+genswap.2+slshutdown.1+nolzma.1+takeover.1+slshutdown.2+psocache.1+compat.1+genswap30.1+beta2fix.1+hairmenu.1+rtx30optimax.1+rulocale.1+dsretry.1+gpuname.1+vkintermediary.1+witcherlist.1+xemfgcount.1+rtx30ota.1+witcher502.1+discordfix.1+diag.1 outputPullMask=1 occupancyHint=0 uiInputs=framed-observations uiRecomposition=game-managed
+[14:23:19.424] OUTPUT_PULL_MASK startup attempted=0 ready=0 published=0 failure=0 publicationAttempted=0 replacementWasVisible=0 unsafePublication=0 requiresRestart=0 firstCreate=0 mayPredate=1 earlyInit=0 sourceSha256= selectedSha256=
+[14:23:19.424] NVIDIA compatibility profile: resolved=1 status=0 profile=larp tier=unknown manifestEntries=414 fetched=2026-11-22 sha256=600FAF87372D8AEC47BDE823079C54C789AD0A20D8993BE81A1233BB6F2BA69A
+[14:23:19.424] Early DLL notification registered: 1
+[14:23:19.425] Streamline slInit control path: entryCurrent=0 iatFallback=0 resolverDiscovery=1 calls=0
+[14:23:19.425] Main-executable GetProcAddress hook: route=KERNEL32.dll
+[14:23:19.425] Streamline feature-function interception installed: 0
+[14:23:19.425] Streamline D3D device interception installed: 0
+[14:23:19.425] Streamline Vulkan info interception installed: 0
+[14:23:19.425] Streamline UI tag interception installed: 0
+[14:23:19.430] Loaded-module discovery initialized: ready=0 route=pending wrappers=0/0 ngx=0/0
+[14:23:19.430] Worker start-up: XeSS route
+[14:23:19.452] XESS {"stage":"asi_start","route":"universal_sdk","asi_sha256":"ae31d1d40ad47c017e7a61c94b40ee828475ebc544bf4a84711c70b7fa46db7c"}
+[14:23:19.452] XESS {"stage":"sdk_route_requires_optiscaler","optiscaler":false,"native_xefg":"untouched"}
+[14:23:19.452] Worker start-up: XeSS route started
+[14:23:19.452] Worker start-up: Reflex discovery
+[14:23:19.452] Worker start-up: presentation policy
+[14:23:19.452] Worker start-up: bridge status
+[14:23:19.452] Worker start-up: watching the control file
+[14:23:19.453] State: route=pending ready=0 routeFailure=1 control=follow 2x gameFG=0 appliedFG=0 restart=0
+[14:23:19.560] XESS {"stage":"d3d12_ready","pair_installed":false}
+[14:23:20.446] Streamline slUpgradeInterface entry detour: installed=1 current=1 method=relocated failure=0 targetRva=0x8120 path=E:\vodka-win64\streamline\sl.interposer.dll
+[14:23:20.472] Streamline slSetD3DDevice entry detour: installed=1 current=1 method=relocated failure=0 targetRva=0x7CE0 path=E:\vodka-win64\streamline\sl.interposer.dll
+[14:23:20.499] Streamline slShutdown entry detour: installed=1 current=1 method=relocated failure=0 targetRva=0x7100 path=E:\vodka-win64\streamline\sl.interposer.dll
+[14:23:20.499] Streamline slInit entry detour: installed=1 current=1 cachedPointersCovered=1 failure=0 targetRva=0x6D40 path=E:\vodka-win64\streamline\sl.interposer.dll
+[14:23:20.499] Streamline loader-return discovery installed: E:\vodka-win64\streamline\sl.interposer.dll
+[14:23:20.499] Streamline feature-function dynamic gateway installed: path=E:\vodka-win64\streamline\sl.interposer.dll
+[14:23:20.499] Streamline NGX resolver discovery installed: E:\vodka-win64\streamline\sl.interposer.dll
+[14:23:20.499] Streamline UI tag dynamic gateway installed: slSetTagForFrame path=E:\vodka-win64\streamline\sl.interposer.dll
+[14:23:20.500] Hook and proxy modules: nvspcap64.dll
+[14:23:20.574] Streamline slInit call=1 sdkVersion=0x2000E0010FEDC flagsBefore=0x185 flagsAfter=0x185 ngxOtaAllowed=0 downloadedStreamlinePlugins=0 loaderDiscovery=1 fullOtaRequested=0 fullOtaEligible=0 profile=larp nvidiaTier=unknown hostVersion=2.14.16.0 providerPreflight=0 fullOtaReason=not-listed selectedGpu=0 earlyGpu=0 nvapiGpuCount=1 nvapiArchitecture=0x190 nativeStreamlinePinned=0 clStateTracking=no-dlss5
+[14:23:20.500] MFG_PROXY_UI armed mainGraphicsImports=0 graphicsProbes=0 nativeTableWrites=0
+[14:23:20.526] MFG_PROXY_UI interposer-entry prepared symbol=CreateDXGIFactory caller=main-executable entryRva=0x27E80 exportWrites=0 nativeTableWrites=0
+[14:23:20.550] MFG_PROXY_UI interposer-entry prepared symbol=CreateDXGIFactory1 caller=main-executable entryRva=0x27ED0 exportWrites=0 nativeTableWrites=0
+[14:23:20.574] MFG_PROXY_UI interposer-entry prepared symbol=CreateDXGIFactory2 caller=main-executable entryRva=0x27F20 exportWrites=0 nativeTableWrites=0
+[14:23:20.728] Streamline loader-return discovery installed: E:\vodka-win64\streamline\sl.common.dll
+[14:23:20.728] Streamline NGX resolver discovery installed: E:\vodka-win64\streamline\sl.common.dll
+[14:23:20.729] Loaded module: wrapperExport=1 wrapperCandidate=0 wrapperPatched=0 wrapperCompiledMaximum=0 ngxExport=0 d3d12=0 vulkan=0 ngxCandidate=0 ngxPatched=0 midpointPatched=0 ngxRuntimeExport=0 runtimeD3D12=0 runtimeVulkan=0 path=E:\vodka-win64\streamline\sl.common.dll
+[14:23:20.742] Streamline loader-return discovery installed: E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:20.742] Streamline NGX resolver discovery installed: E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:20.742] Loaded module: wrapperExport=1 wrapperCandidate=1 wrapperPatched=0 wrapperCompiledMaximum=5 ngxExport=0 d3d12=0 vulkan=0 ngxCandidate=0 ngxPatched=0 midpointPatched=0 ngxRuntimeExport=0 runtimeD3D12=0 runtimeVulkan=0 path=E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:20.742] XESS {"stage":"streamline_provider_route","loaded":true}
+[14:23:20.832] Streamline loader-return discovery installed: C:\WINDOWS\System32\DriverStore\FileRepository\nvcvi.inf_amd64_8d0e8e9a201bcd43\_nvngx.dll
+[14:23:20.832] Streamline NGX resolver discovery installed: C:\WINDOWS\System32\DriverStore\FileRepository\nvcvi.inf_amd64_8d0e8e9a201bcd43\_nvngx.dll
+[14:23:20.832] Ampere NGX interface: driverOwned=1 role=verified-runtime; architecture gates follow the DLSS-G declaration path=C:\WINDOWS\System32\DriverStore\FileRepository\nvcvi.inf_amd64_8d0e8e9a201bcd43\_nvngx.dll
+[14:23:20.984] DLSS 5 DirectX 11 route: NGX runtime D3D11 entries hooked=1
+[14:23:21.008] NGX Vulkan NVSDK_NGX_VULKAN_CreateFeature entry detour: installed=1 current=1 cachedPointersCovered=1 method=relocated failure=0 targetRva=0xE3D0 path=C:\WINDOWS\System32\DriverStore\FileRepository\nvcvi.inf_amd64_8d0e8e9a201bcd43\_nvngx.dll
+[14:23:21.033] NGX Vulkan NVSDK_NGX_VULKAN_CreateFeature1 entry detour: installed=1 current=1 cachedPointersCovered=1 method=relocated failure=0 targetRva=0xE4E0 path=C:\WINDOWS\System32\DriverStore\FileRepository\nvcvi.inf_amd64_8d0e8e9a201bcd43\_nvngx.dll
+[14:23:21.059] NGX Vulkan EvaluateFeature entry detour: installed=1 current=1 cachedPointersCovered=1 method=relocated failure=0 targetRva=0xE680 path=C:\WINDOWS\System32\DriverStore\FileRepository\nvcvi.inf_amd64_8d0e8e9a201bcd43\_nvngx.dll
+[14:23:21.085] NGX Vulkan adapter entry NVSDK_NGX_VULKAN_Init: installed=1 current=1 method=relocated failure=0 targetRva=0xD8D0 path=C:\WINDOWS\System32\DriverStore\FileRepository\nvcvi.inf_amd64_8d0e8e9a201bcd43\_nvngx.dll
+[14:23:21.109] NGX Vulkan adapter entry NVSDK_NGX_VULKAN_Init_Ext: installed=1 current=1 method=relocated failure=0 targetRva=0xDA30 path=C:\WINDOWS\System32\DriverStore\FileRepository\nvcvi.inf_amd64_8d0e8e9a201bcd43\_nvngx.dll
+[14:23:21.134] NGX Vulkan adapter entry NVSDK_NGX_VULKAN_Init_Ext2: installed=1 current=1 method=relocated failure=0 targetRva=0xDBA0 path=C:\WINDOWS\System32\DriverStore\FileRepository\nvcvi.inf_amd64_8d0e8e9a201bcd43\_nvngx.dll
+[14:23:21.158] NGX Vulkan adapter entry NVSDK_NGX_VULKAN_Init_ProjectID: installed=1 current=1 method=relocated failure=0 targetRva=0xDD40 path=C:\WINDOWS\System32\DriverStore\FileRepository\nvcvi.inf_amd64_8d0e8e9a201bcd43\_nvngx.dll
+[14:23:21.183] NGX Vulkan adapter entry NVSDK_NGX_VULKAN_Init_ProjectID_Ext: installed=1 current=1 method=relocated failure=0 targetRva=0xDF10 path=C:\WINDOWS\System32\DriverStore\FileRepository\nvcvi.inf_amd64_8d0e8e9a201bcd43\_nvngx.dll
+[14:23:21.183] Loaded module: wrapperExport=0 wrapperCandidate=0 wrapperPatched=0 wrapperCompiledMaximum=0 ngxExport=0 d3d12=1 vulkan=1 ngxCandidate=0 ngxPatched=0 midpointPatched=0 ngxRuntimeExport=1 runtimeD3D12=1 runtimeVulkan=1 path=C:\WINDOWS\System32\DriverStore\FileRepository\nvcvi.inf_amd64_8d0e8e9a201bcd43\_nvngx.dll
+[14:23:22.003] NGX Vulkan NVSDK_NGX_VULKAN_CreateFeature entry detour: installed=1 current=1 cachedPointersCovered=1 method=relocated failure=0 targetRva=0x17C90 path=E:\vodka-win64\streamline\nvngx_dlssg.dll
+[14:23:22.028] NGX Vulkan NVSDK_NGX_VULKAN_CreateFeature1 entry detour: installed=1 current=1 cachedPointersCovered=1 method=relocated failure=0 targetRva=0x17DE0 path=E:\vodka-win64\streamline\nvngx_dlssg.dll
+[14:23:22.054] NGX Vulkan EvaluateFeature entry detour: installed=1 current=1 cachedPointersCovered=1 method=relocated failure=0 targetRva=0x17FA0 path=E:\vodka-win64\streamline\nvngx_dlssg.dll
+[14:23:22.078] NGX Vulkan adapter entry NVSDK_NGX_VULKAN_Init_Ext: installed=1 current=1 method=relocated failure=0 targetRva=0x18320 path=E:\vodka-win64\streamline\nvngx_dlssg.dll
+[14:23:22.103] NGX Vulkan adapter entry NVSDK_NGX_VULKAN_Init_Ext2: installed=1 current=1 method=relocated failure=0 targetRva=0x18510 path=E:\vodka-win64\streamline\nvngx_dlssg.dll
+[14:23:22.103] DLSS-G cached preset reader: installed=0 failure=0 targetRva=0x0 path=E:\vodka-win64\streamline\nvngx_dlssg.dll
+[14:23:22.103] Loaded module: wrapperExport=0 wrapperCandidate=0 wrapperPatched=0 wrapperCompiledMaximum=0 ngxExport=1 d3d12=1 vulkan=1 ngxCandidate=1 ngxPatched=0 midpointPatched=0 ngxRuntimeExport=0 runtimeD3D12=0 runtimeVulkan=0 path=E:\vodka-win64\streamline\nvngx_dlssg.dll
+[14:23:22.392] NGX Vulkan NVSDK_NGX_VULKAN_CreateFeature entry detour: installed=1 current=1 cachedPointersCovered=1 method=relocated failure=0 targetRva=0x17CB0 path=C:\ProgramData\NVIDIA\NGX\models\dlssg\versions\20318480\files\160_E658700.bin
+[14:23:22.417] NGX Vulkan NVSDK_NGX_VULKAN_CreateFeature1 entry detour: installed=1 current=1 cachedPointersCovered=1 method=relocated failure=0 targetRva=0x17E00 path=C:\ProgramData\NVIDIA\NGX\models\dlssg\versions\20318480\files\160_E658700.bin
+[14:23:22.441] NGX Vulkan EvaluateFeature entry detour: installed=1 current=1 cachedPointersCovered=1 method=relocated failure=0 targetRva=0x17FC0 path=C:\ProgramData\NVIDIA\NGX\models\dlssg\versions\20318480\files\160_E658700.bin
+[14:23:22.465] NGX Vulkan adapter entry NVSDK_NGX_VULKAN_Init_Ext: installed=1 current=1 method=relocated failure=0 targetRva=0x18340 path=C:\ProgramData\NVIDIA\NGX\models\dlssg\versions\20318480\files\160_E658700.bin
+[14:23:22.489] NGX Vulkan adapter entry NVSDK_NGX_VULKAN_Init_Ext2: installed=1 current=1 method=relocated failure=0 targetRva=0x18530 path=C:\ProgramData\NVIDIA\NGX\models\dlssg\versions\20318480\files\160_E658700.bin
+[14:23:22.489] DLSS-G cached preset reader: installed=0 failure=0 targetRva=0x0 path=C:\ProgramData\NVIDIA\NGX\models\dlssg\versions\20318480\files\160_E658700.bin
+[14:23:22.489] Loaded module: wrapperExport=0 wrapperCandidate=0 wrapperPatched=0 wrapperCompiledMaximum=0 ngxExport=1 d3d12=1 vulkan=1 ngxCandidate=1 ngxPatched=0 midpointPatched=0 ngxRuntimeExport=0 runtimeD3D12=0 runtimeVulkan=0 path=C:\ProgramData\NVIDIA\NGX\models\dlssg\versions\20318480\files\160_E658700.bin
+[14:23:23.326] Streamline loader-return discovery installed: E:\vodka-win64\streamline\sl.pcl.dll
+[14:23:23.326] Streamline NGX resolver discovery installed: E:\vodka-win64\streamline\sl.pcl.dll
+[14:23:23.326] Loaded module: wrapperExport=1 wrapperCandidate=0 wrapperPatched=0 wrapperCompiledMaximum=0 ngxExport=0 d3d12=0 vulkan=0 ngxCandidate=0 ngxPatched=0 midpointPatched=0 ngxRuntimeExport=0 runtimeD3D12=0 runtimeVulkan=0 path=E:\vodka-win64\streamline\sl.pcl.dll
+[14:23:23.338] Streamline loader-return discovery installed: E:\vodka-win64\streamline\sl.reflex.dll
+[14:23:23.338] Streamline NGX resolver discovery installed: E:\vodka-win64\streamline\sl.reflex.dll
+[14:23:23.338] Loaded module: wrapperExport=1 wrapperCandidate=0 wrapperPatched=0 wrapperCompiledMaximum=0 ngxExport=0 d3d12=0 vulkan=0 ngxCandidate=0 ngxPatched=0 midpointPatched=0 ngxRuntimeExport=0 runtimeD3D12=0 runtimeVulkan=0 path=E:\vodka-win64\streamline\sl.reflex.dll
+[14:23:23.339] Streamline slInit original result=0 call=1
+[14:23:23.345] Streamline plug-in retention allowed at slSetD3DDevice (slInit calls=1)
+[14:23:23.380] D157 D3D12 adapter verification: luid=0x00000000000145CA capability=8.9 verified=1
+[14:23:23.380] Unified GPU selection: family=Ada (SM89) adapterLuid=0x00000000000145CA
+[14:23:23.413] Streamline maximum: patched RVA 0x59609 (compiled=5): E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:23.442] DLSS-G wrapper route generation=353 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:23.442] DLSS-G wrapper route generation=353 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:23.467] NGX Vulkan runtime ReleaseFeature hook (live preset switching): installed=1 path=C:\WINDOWS\System32\DriverStore\FileRepository\nvcvi.inf_amd64_8d0e8e9a201bcd43\_nvngx.dll
+[14:23:23.468] NGX MFG count/index gate restored with verified atomic publication at RVA 0x626B4: E:\vodka-win64\streamline\nvngx_dlssg.dll
+[14:23:23.659] NGX MFG count/index gate restored with verified atomic publication at RVA 0x626D4: C:\ProgramData\NVIDIA\NGX\models\dlssg\versions\20318480\files\160_E658700.bin
+[14:23:23.954] Reflex FPS limit plug-in hooked: version 2.14.16.0 path=E:\vodka-win64\streamline\sl.reflex.dll
+[14:23:24.060] DLSS-G wrapper route generation=353 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:24.168] DLSS-G wrapper route generation=353 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:24.376] DLSS-G wrapper route generation=353 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:24.583] DLSS-G wrapper route generation=353 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:24.578] Latency monitor: state=1 frames=0 widened=0 mean=0.0 ms 1%high=0.0 ms real=0.0 ms game=0.0 fg=0.0 display=0.0 ms exact=0/1000 measured=0 no_start=0 no_flip=0 no_outputs=0 implausible=0 (before_start=0 before_present=0 too_long=0) clamped=0 between=0 inferred=0 unassigned=0 overwritten=0 resyncs=0
+[14:23:24.691] DLSS-G wrapper route generation=353 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:24.899] DLSS-G wrapper route generation=353 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:25.010] DLSS-G wrapper route generation=353 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:25.313] DLSS 5 provider mapped: nvngx_dlssnr.dll base=0x00007FFAA6B40000 path=E:\vodka-win64\dlss\nvngx_dlssnr.dll loader=E:\vodka-win64\mfg\MFGUnlocker.dll stack=ntdll.dll+0x175F3 < ntdll.dll+0x169B6 < ntdll.dll+0x7DAE5 < ntdll.dll+0x7D9F7 < ntdll.dll+0x2AAD4 < ntdll.dll+0x2A6E0 < ntdll.dll+0x3E6C0 < KERNELBASE.dll+0x1962F < MFGUnlocker.dll+0x22283 < _nvngx.dll+0x62463 < _nvngx.dll+0x5408F < _nvngx.dll+0x543CA < _nvngx.dll+0x42DAA < _nvngx.dll+0x448E6 < _nvngx.dll+0x45DEF < _nvngx.dll+0x698E7
+[14:23:25.319] DLSS-G wrapper route generation=353 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:25.528] DLSS-G wrapper route generation=353 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:25.679] DLSS SR provider DRS preset read: result=0 driver=none selection=game/driver answer=driver's fixedByDriver=0 runtimeOverride=1
+[14:23:25.679] DLSS SR provider DRS preset read: result=0 driver=C selection=game/driver answer=driver's fixedByDriver=1 runtimeOverride=1
+[14:23:25.837] DLSS-G wrapper route generation=353 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:26.334] DLSS RR provider DRS preset read: result=0 driver=none selection=game/driver answer=driver's fixedByDriver=0 runtimeOverride=1
+[14:23:26.334] DLSS RR provider DRS preset read: result=0 driver=latest selection=game/driver answer=driver's fixedByDriver=1 runtimeOverride=1
+[14:23:26.602] DLSS-G wrapper route generation=353 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:26.602] DLSS-G wrapper route generation=353 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:26.602] Latency monitor: slPCLSetMarker wrapped (the game's latency markers are timed, then forwarded)
+[14:23:26.675] MFG_PROXY_UI renderer-imports result=armed imports=2 published=2 rollbackVerified=1 path=E:\vodka-win64\xess\libxess.dll
+[14:23:26.692] MFG_PROXY_UI factory gateway first call api=CreateDXGIFactory1 entry=dxgi.dll caller=libxess.dll+0x1D20D5
+[14:23:26.692] MFG_PROXY_UI factory beneath Streamline skipped: the factory returned is not Streamline's proxy at dxgi.dll+0x1B950; the menu stays on the game's frames
+[14:23:26.692] MFG_PROXY_UI state=active boundary=real-factory-return nativeTableWrites=0
+[14:23:26.692] MFG_PROXY_UI factory beneath Streamline skipped: the factory returned is not Streamline's proxy at dxgi.dll+0x1B950; the menu stays on the game's frames
+[14:23:26.693] MFG_PROXY_UI factory beneath Streamline skipped: the factory returned is not Streamline's proxy at dxgi.dll+0x1B950; the menu stays on the game's frames
+[14:23:26.748] DLSS-G wrapper route generation=353 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:26.750] MFG_PROXY_UI renderer-imports result=armed imports=3 published=3 rollbackVerified=1 path=E:\vodka-win64\fsr\amd_fidelityfx_upscaler_dx12.dll
+[14:23:26.750] MFG_PROXY_UI renderer-imports result=armed imports=3 published=3 rollbackVerified=1 path=E:\vodka-win64\fsr\amd_fidelityfx_framegeneration_dx12.dll
+[14:23:26.858] DLSS-G wrapper route generation=353 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:26.946] MFG_PROXY_UI factory gateway first call api=CreateDXGIFactory2 entry=dxgi.dll caller=vodka.exe+0xBE7BDE
+[14:23:26.969] DLSS-G wrapper route generation=353 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=0 (unavailable) active=0 path=E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:27.446] Streamline slUpgradeInterface call=1 result=0 ownedInput=1 caller=vodka.exe+0x246671 input={000001CAE4556950 factory ours=1 queryInterface=MFGUnlocker.dll+0x132C90} output={000001CAE36412C0 factory ours=1 queryInterface=sl.interposer.dll+0x28810}
+[14:23:27.500] Active DLSS-G wrapper selected by real call: generation=353 patched=1 compiledMaximum=5 version=2.14.16.0 path=E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:27.573] DLSS-G lifecycle route generation=353 installed=1 current=1 method=relocated failure=0 path=E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:27.477] MFG_PROXY_UI swapchain creation 1: method=CreateSwapChainForHwnd hr=0x00000000 outer=1 caller=sl.dlss_g.dll+0x6756C factoryBelow={000001CAE9787080 factory ours=0 queryInterface=dxgi.dll+0x1B950} chain={000001CAF7CDE7A0 swapchain ours=0 queryInterface=dxgi.dll+0x19D00}
+[14:23:27.480] MFG_PROXY_UI input ready imports=3
+[14:23:27.482] MFG_PROXY_UI renderer registered layer=creation-return buffers=layer-local index=layer-local queue=creation-argument device=matched
+[14:23:27.482] MFG_PROXY_UI swapchain proxy attached after existing creation chain completed; nativeTableWrites=0
+[14:23:27.585] DLSS-G wrapper route generation=353 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=1 (relocated) active=1 path=E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:27.655] MFG_STATUS_UI fresh snapshot source=process-memory
+[14:23:27.675] UI language ru-RU: font ready (UI font)
+[14:23:27.891] State: route=pending ready=0 routeFailure=8 control=follow 2x gameFG=0 appliedFG=0 restart=0
+[14:23:28.003] DLSS-G wrapper route generation=353 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=1 (relocated) active=1 path=E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:28.121] DLSS-G wrapper route generation=353 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=1 (relocated) active=1 path=E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:31.152] DLSS-G wrapper route generation=353 public=1/1 (hotpatch/relocated) internalFallback=0/0 (unavailable/unavailable) release=1 (relocated) active=1 path=E:\vodka-win64\streamline\sl.dlss_g.dll
+[14:23:39.824] First-chance exception 0xC000001D (illegal instruction) at larp-image-b99f876b74d4a77f.dll+0x2E7FF1 on thread 1696; stack: larp-image-b99f876b74d4a77f.dll+0x2E7FF1 < larp-image-b99f876b74d4a77f.dll+0x5BEC0C6 < larp-image-b99f876b74d4a77f.dll+0x36B7DF < larp-image-b99f876b74d4a77f.dll+0x56B507D < larp-image-b99f876b74d4a77f.dll+0x275FBB5 < larp-image-b99f876b74d4a77f.dll+0x1D0CAB6 < larp-image-b99f876b74d4a77f.dll+0x21B7733 < larp-image-b99f876b74d4a77f.dll+0x21B7540 < larp-image-b99f876b74d4a77f.dll+0x1D839DE < larp-image-b99f876b74d4a77f.dll+0x81AFB9 < larp-image-b99f876b74d4a77f.dll+0x53EC079 < larp-image-b99f876b74d4a77f.dll+0x53EBF66 (observed only: the code that raised it may handle it)
+[14:23:39.824]   stack continues: larp-image-b99f876b74d4a77f.dll+0x661F0 < larp-image-b99f876b74d4a77f.dll+0x1D109C9 < larp-image-b99f876b74d4a77f.dll+0x5A91C0D < larp-image-b99f876b74d4a77f.dll+0x56A1E5A < vodka.exe+0x1050A7C < vodka.exe+0x105A550 < vodka.exe+0x422665 < KERNEL32.DLL+0x2DDA7 < ntdll.dll+0xC9C6C
+[14:24:07.546] First-chance exception 0xC000001D (illegal instruction) at larp-image-b99f876b74d4a77f.dll+0x5084782 on thread 3536; stack: larp-image-b99f876b74d4a77f.dll+0x5084782 < larp-image-b99f876b74d4a77f.dll+0x4FAB8A9 < larp-image-b99f876b74d4a77f.dll+0x111941 < larp-image-b99f876b74d4a77f.dll+0x4FBBF86 < larp-image-b99f876b74d4a77f.dll+0x234941 < larp-image-b99f876b74d4a77f.dll+0x50F69EB < larp-image-b99f876b74d4a77f.dll+0x50F2D7C < larp-image-b99f876b74d4a77f.dll+0x55714D < larp-image-b99f876b74d4a77f.dll+0xC018D < larp-image-b99f876b74d4a77f.dll+0x4F54D44 < larp-image-b99f876b74d4a77f.dll+0x257035E < larp-image-b99f876b74d4a77f.dll+0x221C29C (observed only: the code that raised it may handle it)
+[14:24:07.546]   stack continues: larp-image-b99f876b74d4a77f.dll+0x2215ECA < vodka.exe+0x34CF6E < KERNEL32.DLL+0x2DDA7 < ntdll.dll+0xC9C6C
+[14:24:10.314] First-chance exception 0xC000001D (illegal instruction) at larp-image-b99f876b74d4a77f.dll+0x55B1811 on thread 28880; stack: larp-image-b99f876b74d4a77f.dll+0x55B1811 < larp-image-b99f876b74d4a77f.dll+0x2682B07 < larp-image-b99f876b74d4a77f.dll+0x95FA74 < larp-image-b99f876b74d4a77f.dll+0x95F4D2 < larp-image-b99f876b74d4a77f.dll+0x36D6A2 < larp-image-b99f876b74d4a77f.dll+0x95EE7F < larp-image-b99f876b74d4a77f.dll+0x95EBEE < larp-image-b99f876b74d4a77f.dll+0xB9448 < larp-image-b99f876b74d4a77f.dll+0x6524F0 < larp-image-b99f876b74d4a77f.dll+0x65209B < larp-image-b99f876b74d4a77f.dll+0x652036 < larp-image-b99f876b74d4a77f.dll+0xBC4B8 (observed only: the code that raised it may handle it)
+[14:24:10.314]   stack continues: larp-image-b99f876b74d4a77f.dll+0x4F4B23A < larp-image-b99f876b74d4a77f.dll+0x4F4B1E0 < larp-image-b99f876b74d4a77f.dll+0x3F2EB9E < larp-image-b99f876b74d4a77f.dll+0x63E78 < larp-image-b99f876b74d4a77f.dll+0x4EAA05A < larp-image-b99f876b74d4a77f.dll+0x221C29C < larp-image-b99f876b74d4a77f.dll+0x2215ECA < vodka.exe+0x34CF6E < KERNEL32.DLL+0x2DDA7 < ntdll.dll+0xC9C6C
+[14:24:11.934] First-chance exception 0xC000001D (illegal instruction) at larp-image-b99f876b74d4a77f.dll+0x269DCB2 on thread 13972; stack: larp-image-b99f876b74d4a77f.dll+0x269DCB2 < larp-image-b99f876b74d4a77f.dll+0x36E1F3 < larp-image-b99f876b74d4a77f.dll+0x2687525 < larp-image-b99f876b74d4a77f.dll+0x2C04CE1 < larp-image-b99f876b74d4a77f.dll+0x2C03B01 < larp-image-b99f876b74d4a77f.dll+0x193D621 < larp-image-b99f876b74d4a77f.dll+0x10A20AD < larp-image-b99f876b74d4a77f.dll+0x8AA653 < larp-image-b99f876b74d4a77f.dll+0xF4004E < larp-image-b99f876b74d4a77f.dll+0xF3FF60 < larp-image-b99f876b74d4a77f.dll+0x63E78 < larp-image-b99f876b74d4a77f.dll+0x4EAA05A (observed only: the code that raised it may handle it)
+[14:24:11.934]   stack continues: larp-image-b99f876b74d4a77f.dll+0x221C29C < larp-image-b99f876b74d4a77f.dll+0x2215ECA < vodka.exe+0x34CF6E < KERNEL32.DLL+0x2DDA7 < ntdll.dll+0xC9C6C
+[14:24:13.418] First-chance exception 0xC000001D (illegal instruction) at larp-image-b99f876b74d4a77f.dll+0x7F1AC9 on thread 5232; stack: larp-image-b99f876b74d4a77f.dll+0x7F1AC9 < larp-image-b99f876b74d4a77f.dll+0x7F1201 < larp-image-b99f876b74d4a77f.dll+0x7F0BD0 < larp-image-b99f876b74d4a77f.dll+0x1452859 < larp-image-b99f876b74d4a77f.dll+0x262307F < larp-image-b99f876b74d4a77f.dll+0x1258C3D < larp-image-b99f876b74d4a77f.dll+0x43C4591 < vodka.exe+0xA2469 < larp-image-b99f876b74d4a77f.dll+0x43C4314 < larp-image-b99f876b74d4a77f.dll+0x2215ECA < vodka.exe+0x34CF6E < KERNEL32.DLL+0x2DDA7 (observed only: the code that raised it may handle it)
+[14:24:13.418]   stack continues: ntdll.dll+0xC9C6C
+[14:24:13.418] First-chance exception 0xC000001D (illegal instruction) at larp-image-b99f876b74d4a77f.dll+0x7F1B29 on thread 5232; stack: larp-image-b99f876b74d4a77f.dll+0x7F1B29 < larp-image-b99f876b74d4a77f.dll+0x7F1201 < larp-image-b99f876b74d4a77f.dll+0x7F0BD0 < larp-image-b99f876b74d4a77f.dll+0x1452859 < larp-image-b99f876b74d4a77f.dll+0x262307F < larp-image-b99f876b74d4a77f.dll+0x1258C3D < larp-image-b99f876b74d4a77f.dll+0x43C4591 < vodka.exe+0xA2469 < larp-image-b99f876b74d4a77f.dll+0x43C4314 < larp-image-b99f876b74d4a77f.dll+0x2215ECA < vodka.exe+0x34CF6E < KERNEL32.DLL+0x2DDA7 (observed only: the code that raised it may handle it)
+[14:24:13.418]   stack continues: ntdll.dll+0xC9C6C
+[14:24:13.418] First-chance exception 0xC000001D (illegal instruction) at larp-image-b99f876b74d4a77f.dll+0x7F1B38 on thread 5232; stack: larp-image-b99f876b74d4a77f.dll+0x7F1B38 < larp-image-b99f876b74d4a77f.dll+0x7F1201 < larp-image-b99f876b74d4a77f.dll+0x7F0BD0 < larp-image-b99f876b74d4a77f.dll+0x1452859 < larp-image-b99f876b74d4a77f.dll+0x262307F < larp-image-b99f876b74d4a77f.dll+0x1258C3D < larp-image-b99f876b74d4a77f.dll+0x43C4591 < vodka.exe+0xA2469 < larp-image-b99f876b74d4a77f.dll+0x43C4314 < larp-image-b99f876b74d4a77f.dll+0x2215ECA < vodka.exe+0x34CF6E < KERNEL32.DLL+0x2DDA7 (observed only: the code that raised it may handle it)
+[14:24:13.418]   stack continues: ntdll.dll+0xC9C6C
+[14:24:13.418] First-chance exception 0xC000001D (illegal instruction) at larp-image-b99f876b74d4a77f.dll+0x7F1B44 on thread 5232; stack: larp-image-b99f876b74d4a77f.dll+0x7F1B44 < larp-image-b99f876b74d4a77f.dll+0x7F1201 < larp-image-b99f876b74d4a77f.dll+0x7F0BD0 < larp-image-b99f876b74d4a77f.dll+0x1452859 < larp-image-b99f876b74d4a77f.dll+0x262307F < larp-image-b99f876b74d4a77f.dll+0x1258C3D < larp-image-b99f876b74d4a77f.dll+0x43C4591 < vodka.exe+0xA2469 < larp-image-b99f876b74d4a77f.dll+0x43C4314 < larp-image-b99f876b74d4a77f.dll+0x2215ECA < vodka.exe+0x34CF6E < KERNEL32.DLL+0x2DDA7 (observed only: the code that raised it may handle it); later new fault sites are listed only in crash and exit records
+[14:24:13.418]   stack continues: ntdll.dll+0xC9C6C
+[14:24:13.556] DLSS SR Create: result=0x00000001 handle=000001CC495158B0 render=1712x960 output=2560x1440 quality=2 gameHint=K selection=game/driver fixedByDriver=1 api=d3d12
+[14:24:14.015] DLSS RR Create: result=0x00000001 handle=000001CD50171210 render=1712x960 output=2560x1440 quality=2 gameHint=F selection=game/driver fixedByDriver=1 api=d3d12
+[14:24:14.216] Streamline tag first seen: type=0 framed=1 list=1 tagIdentity=1 tagVersion=1 lifecycle=0 extent=0,0 1712x960 resource=1 resourceIdentity=1 resourceVersion=1 resourceType=0x3A9D70CF resourceKind=0 native=1 state=0x40 format=19 size=1712x960
+[14:24:14.216] Streamline tag first seen: type=1 framed=1 list=1 tagIdentity=1 tagVersion=1 lifecycle=0 extent=0,0 1712x960 resource=1 resourceIdentity=1 resourceVersion=1 resourceType=0x3A9D70CF resourceKind=0 native=1 state=0x40 format=34 size=1712x960
+[14:24:14.216] Streamline tag first seen: type=2 framed=1 list=1 tagIdentity=1 tagVersion=1 lifecycle=0 extent=0,0 2560x1440 resource=1 resourceIdentity=1 resourceVersion=1 resourceType=0x3A9D70CF resourceKind=0 native=1 state=0x880 format=28 size=2560x1440
+[14:24:14.217] DLSS-G state sample: frames presented since prior query=1 (maximum generated per real frame=5, status=0)
+[14:24:14.217] D157 D3D12 adapter verification: luid=0x00000000000145CA capability=8.9 verified=1
+[14:24:14.218] NGX_CREATE observed=1 dispatch=runtime feature=11 api=D3D12 frameGeneration=1
+[14:24:14.218] MFG_CREATE pre-call=1 dispatch=runtime api=D3D12 providerAccepted=0 routeCommitted=0 adapterVerified=1 backportReadyAtCreate=0 targetRva=0x6A8E0 callerPreserved=0
+[14:24:14.218] NGX_RESULT_LITE event=begin id=1 parent=0 tid=18464 kind=5 owner=00007FFBAA280000 generation=363 rva=0x6A8E0 command=000001CAF81FD610 parameters=000001CAE1E27BF0 caller=00007FFBAA528A7B
+[14:24:14.218] D157 D3D12 adapter verification: luid=0x00000000000145CA capability=8.9 verified=1
+[14:24:14.218] NGX_CREATE observed=2 dispatch=provider feature=11 api=D3D12 frameGeneration=1
+[14:24:14.223] D157 midpoint fix published at provider RVA 0x64D410: C:\ProgramData\NVIDIA\NGX\models\dlssg\versions\20318480\files\160_E658700.bin
+[14:24:14.224] OUTPUT_PULL_MASK variant=mask-only ready=0 published=0 failure=2 replacementWasVisible=0 unsafePublication=0 requiresRestart=0 firstCreate=1 mayPredate=1 earlyInitObserved=1 provider=C:\ProgramData\NVIDIA\NGX\models\dlssg\versions\20318480\files\160_E658700.bin
+[14:24:14.224] MFG_CREATE pre-call=2 dispatch=provider api=D3D12 providerAccepted=1 routeCommitted=1 adapterVerified=1 backportReadyAtCreate=1 targetRva=0x13120 callerPreserved=1
+[14:24:14.224] NGX_RESULT_LITE event=provider-entry id=1 parent=1 tid=18464 owner=000001CAD3540000 generation=671 rva=0x13120 command=000001CAF81FD610 parameters=000001CAE1E27BF0 caller=00007FFBAA28F3C3 result=unobserved
+[14:24:14.288] NGX_RESULT_LITE event=return id=1 parent=0 tid=18464 kind=5 owner=00007FFBAA280000 rva=0x6A8E0 result=0x00000001 success=1 outputReadable=1 handle=000001CD80A2AC20
+[14:24:14.217] XESS {"stage":"vk_host_game_fg","on":true}
+[14:24:14.217] XESS {"stage":"d3d12_game_frame_generation","on":true}
+[14:24:14.217] XESS {"stage":"d3d12_dlssg_applied","on":true}
+[14:24:14.313] Bridge readiness changed: ready=1 route=external wrappers=1/1 ngx=1/2
+[14:24:14.350] Live-reapplied follow-game options: dynamic=0 multiplier=3x result=0
+[14:24:14.350] UI recomposition: enabled=0 forced=0 inputsReady=0 gameEnabled=0 optionsVersion=5 hudlessFormat=28 uiFormat=28
+[14:24:14.699] DLSS-G state sample: frames presented since prior query=3 (maximum generated per real frame=5, status=0)
+[14:24:15.219] State: route=external ready=1 routeFailure=0 control=follow 2x gameFG=1 appliedFG=1 restart=0
+[14:24:21.265] State heartbeat: route=external ready=1 routeFailure=0 control=follow 2x gameFG=1 appliedFG=1 restart=0 | setOptions=3 getState=109 ngxCreate=2 fgCreate=2 ngxEvaluate=208 presented=3 menu(state=2 reason=0 factories=5/5 chains=1/1 presents=5473 input=2/3 keys=0 opens=0) suppressedRepeats=722
+[14:24:22.519] XESS {"stage":"vk_host_game_fg","on":false}
+[14:24:22.519] XESS {"stage":"d3d12_game_frame_generation","on":false}
+[14:24:22.519] XESS {"stage":"d3d12_dlssg_applied","on":false}
+[14:24:23.280] State: route=external ready=1 routeFailure=0 control=follow 2x gameFG=0 appliedFG=0 restart=0
+[14:24:24.590] Latency monitor: state=4 frames=0 widened=0 mean=0.0 ms 1%high=0.0 ms real=0.0 ms game=0.0 fg=0.0 display=0.0 ms exact=0/1000 measured=0 no_start=0 no_flip=0 no_outputs=546 implausible=0 (before_start=0 before_present=0 too_long=0) clamped=0 between=0 inferred=0 unassigned=0 overwritten=5059 resyncs=0
+[14:24:25.132] DLSS-G state sample: frames presented since prior query=1 (maximum generated per real frame=5, status=0)
+[14:24:25.169] DLSS-G state sample: frames presented since prior query=3 (maximum generated per real frame=5, status=0)
+[14:24:25.131] XESS {"stage":"vk_host_game_fg","on":true}
+[14:24:25.131] XESS {"stage":"d3d12_game_frame_generation","on":true}
+[14:24:25.132] XESS {"stage":"d3d12_dlssg_applied","on":true}
+[14:24:25.296] State: route=external ready=1 routeFailure=0 control=follow 2x gameFG=1 appliedFG=1 restart=0
+[14:24:37.365] DLSS SR Create: result=0x00000001 handle=000001CC49529930 render=1968x1104 output=2560x1440 quality=2 gameHint=K selection=game/driver fixedByDriver=1 api=d3d12
+[14:24:43.032] DLSS RR Create: result=0x00000001 handle=000001CDA910A430 render=1488x832 output=2560x1440 quality=1 gameHint=F selection=game/driver fixedByDriver=1 api=d3d12
+[14:24:46.164] DLSS-G state sample: frames presented since prior query=1 (maximum generated per real frame=5, status=0)
+[14:24:46.163] XESS {"stage":"vk_host_game_fg","on":false}
+[14:24:46.164] XESS {"stage":"d3d12_game_frame_generation","on":false}
+[14:24:46.164] XESS {"stage":"d3d12_dlssg_applied","on":false}
+[14:24:46.196] XESS {"stage":"vk_host_game_fg","on":true}
+[14:24:46.196] XESS {"stage":"d3d12_game_frame_generation","on":true}
+[14:24:46.196] XESS {"stage":"d3d12_dlssg_applied","on":true}
+[14:24:46.690] DLSS-G state sample: frames presented since prior query=3 (maximum generated per real frame=5, status=0)
+[14:24:46.996] DLSS-G state sample: frames presented since prior query=1 (maximum generated per real frame=5, status=0)
+[14:24:46.996] XESS {"stage":"vk_host_game_fg","on":false}
+[14:24:46.996] XESS {"stage":"d3d12_game_frame_generation","on":false}
+[14:24:46.996] XESS {"stage":"d3d12_dlssg_applied","on":false}
+[14:24:47.447] State: route=external ready=1 routeFailure=0 control=follow 2x gameFG=0 appliedFG=0 restart=0
+[14:24:47.494] XESS {"stage":"vk_host_game_fg","on":true}
+[14:24:47.494] XESS {"stage":"d3d12_game_frame_generation","on":true}
+[14:24:47.494] XESS {"stage":"d3d12_dlssg_applied","on":true}
+[14:24:47.925] DLSS-G state sample: frames presented since prior query=3 (maximum generated per real frame=5, status=0)
+[14:24:48.456] State: route=external ready=1 routeFailure=0 control=follow 2x gameFG=1 appliedFG=1 restart=0
+[14:24:56.642] DLSS-G state sample: frames presented since prior query=1 (maximum generated per real frame=5, status=0)
+[14:24:56.846] DLSS-G state sample: frames presented since prior query=3 (maximum generated per real frame=5, status=0)
+[14:25:21.705] State heartbeat: route=external ready=1 routeFailure=0 control=follow 2x gameFG=1 appliedFG=1 restart=0 | setOptions=9 getState=880 ngxCreate=2 fgCreate=2 ngxEvaluate=1728 presented=3 menu(state=2 reason=0 factories=5/5 chains=1/1 presents=7832 input=2/3 keys=0 opens=0) suppressedRepeats=722
+[14:25:24.626] Latency monitor: state=4 frames=0 widened=0 mean=0.0 ms 1%high=0.0 ms real=0.0 ms game=0.0 fg=0.0 display=0.0 ms exact=0/1000 measured=0 no_start=0 no_flip=0 no_outputs=2820 implausible=0 (before_start=0 before_present=0 too_long=0) clamped=0 between=0 inferred=0 unassigned=0 overwritten=5123 resyncs=0
+[14:25:30.282] DLSS RR Create: result=0x00000001 handle=000001CE1C38E970 render=1712x960 output=2560x1440 quality=2 gameHint=F selection=game/driver fixedByDriver=1 api=d3d12

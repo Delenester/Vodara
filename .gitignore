@@ -1,0 +1,4 @@
+# Files larger than GitHub's 100 MB limit.
+# The complete folder (including these files) is attached to the GitHub Release.
+/dlss/nvngx_dlssnr.dll
+/dlss-nr-compat/nvngx_dlssnr.dll
